@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Babe ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg,#230d20,#702747,#d36b8e);
+  color: white;
+  font-family: Georgia,serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+section {
+  padding: 65px 18px;
+  max-width: 750px;
+  margin: auto;
+}
+
+h1 { font-size: 42px; color: #ffd5e4; }
+h2 { color: #ffc5dc; font-size: 29px; }
+p { line-height: 1.8; font-size: 18px; }
+
+button {
+  border: 0;
+  border-radius: 30px;
+  padding: 14px 25px;
+  background: #ffb5d0;
+  color: #55152e;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 10px;
+}
+
+button:active { transform: scale(.96); }
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.big-heart {
+  font-size: 85px;
+  animation: heartbeat 1.2s infinite;
+}
+
+.card {
+  background: #ffffff15;
+  border: 1px solid #ffffff30;
+  border-radius: 20px;
+  padding: 24px;
+  margin: 20px 0;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid #ffd1e1;
+}
+
+.message {
+  background: #ffffff17;
+  padding: 17px;
+  margin: 12px 0;
+  border-radius: 15px;
+  font-size: 17px;
+}
+
+#letter { display: none; }
+
+#cake {
+  font-size: 95px;
+  margin: 20px;
+}
+
+.hidden { display: none; }
+
+footer {
+  padding: 40px 15px;
+  color: #ffd5e4;
+}
+
+.floating {
+  position: fixed;
+  bottom: -30px;
+  animation: rise 7s linear forwards;
+  pointer-events: none;
+  z-index: 10;
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.18); }
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@media(max-width:400px) {
+  h1 { font-size: 34px; }
+  .gallery img { height: 160px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING -->
+<section class="hero">
+  <div class="big-heart">❤️</div>
+  <h1>Happy Birthday, My Babe!</h1>
+  <p>I have something special for you...</p>
+  <p>One little surprise, made with lots of love. 💕</p>
+  <button onclick="openSurprise()">Open Your Surprise 💌</button>
+</section>
+
+<div id="main" class="hidden">
+
+<!-- INTRODUCTION -->
+<section>
+  <h1>Happy Birthday Beautiful! 🎂</h1>
+  <p>
+    Today is your special day, and I wish I could be
+    right beside you, holding your hands and celebrating
+    every beautiful moment with you.
+  </p>
+  <p>You deserve all the happiness in this universe. ❤️</p>
+</section>
+
+<!-- PHOTOS -->
+<section>
+  <h2>Our Beautiful Memories 📸</h2>
+  <p>Every picture holds a special memory.</p>
+
+  <div class="gallery">
+    <img src="photo1.jpg" alt="Our memory 1">
+    <img src="photo2.jpg" alt="Our memory 2">
+    <img src="photo3.jpg" alt="Our memory 3">
+    <img src="photo4.jpg" alt="Our memory 4">
+    <img src="photo5.jpg" alt="Our memory 5">
+    <img src="photo6.jpg" alt="Our memory 6">
+  </div>
+</section>
+
+<!-- LOVE MESSAGES -->
+<section>
+  <h2>20 Reasons Why You're Special 💗</h2>
+
+  <div class="message">1. Your smile makes my day beautiful.</div>
+  <div class="message">2. You are my favourite person.</div>
+  <div class="message">3. You make ordinary days special.</div>
+  <div class="message">4. I love the way you laugh.</div>
+  <div class="message">5. You make my heart happy.</div>
+  <div class="message">6. Every moment with you matters.</div>
+  <div class="message">7. You are my sweetest thought.</div>
+  <div class="message">8. I love talking to you.</div>
+  <div class="message">9. You make my world brighter.</div>
+  <div class="message">10. I am lucky to have you.</div>
+  <div class="message">11. You are my favourite notification.</div>
+  <div class="message">12. I wish I could hug you right now.</div>
+  <div class="message">13. You make distance feel smaller.</div>
+  <div class="message">14. I want more memories with you.</div>
+  <div class="message">15. You deserve endless happiness.</div>
+  <div class="message">16. I love your beautiful heart.</div>
+  <div class="message">17. You are my favourite hello.</div>
+  <div class="message">18. I want to see you happy always.</div>
+  <div class="message">19. My heart chooses you every day.</div>
+  <div class="message">20. I love you more than words can say.</div>
+</section>
+
+<!-- CAKE -->
+<section>
+  <h2>A Birthday Cake Just For You 🎂</h2>
+  <div id="cake">🎂</div>
+  <p id="cakeText">Make a wish, my love! ✨</p>
+  <button onclick="blowCandles()">Blow the Candles 🕯️</button>
+</section>
+
+<!-- SECRET LETTER -->
+<section>
+  <h2>A Little Letter For You 💌</h2>
+  <div class="card">
+    <p>There is something I want you to know...</p>
+    <button onclick="showLetter()">Open My Heart ❤️</button>
+
+    <div id="letter">
+      <h2>My Dearest Babe,</h2>
+      <p>
+        Happy Birthday to the most special person in my life.
+        I don't know how to explain everything I feel,
+        but I want you to know how much you mean to me.
+      </p>
+      <p>
+        Thank you for coming into my life and making
+        it more beautiful. Even on difficult days,
+        thinking about you makes me smile.
+      </p>
+      <p>
+        I wish I could be there today, give you the
+        biggest hug, hold your hands and tell you
+        how much I love you.
+      </p>
+      <p>
+        May all your dreams come true. May you always
+        smile, stay happy and receive all the love
+        you deserve.
+      </p>
+      <p>
+        No matter how many birthdays come and go,
+        I hope I get to celebrate many more with you.
+      </p>
+      <h2>Forever yours. ❤️</h2>
+        <div style="font-size:45px">💋❤️🌹</div>
+    </div>
+  </div>
+</section>
+
+<!-- MUSIC -->
+<section>
+  <h2>A Song For You 🎵</h2>
+  <p>Because every beautiful love story deserves music.</p>
+  <audio id="music" src="song.mp3" loop></audio>
+  <button onclick="toggleMusic()" id="musicBtn">▶ Play Music</button>
+</section>
+
+<footer>
+  <h2>Happy Birthday Once Again! ❤️</h2>
+  <p>You're my favourite person, today and always.</p>
+  <div style="font-size:40px">❤️💕🌹✨</div>
+  <p>Made with endless love. 💋</p>
+</footer>
+
+</div>
+
+<script>
+function openSurprise() {
+  document.getElementById("main").classList.remove("hidden");
+  document.getElementById("main").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function showLetter() {
+  document.getElementById("letter").style.display = "block";
+}
+
+function blowCandles() {
+  document.getElementById("cake").innerHTML = "🎂💨";
+  document.getElementById("cakeText").innerHTML =
+    "Your wish is on its way! ❤️✨";
+}
+
+function toggleMusic() {
+  const music = document.getElementById("music");
+  const btn = document.getElementById("musicBtn");
+
+  if (music.paused) {
+    music.play().then(() => {
+      btn.innerHTML = "⏸ Pause Music";
+    }).catch(() => {
+      alert("Please add song.mp3 to your GitHub repository first.");
+    });
+  } else {
+    music.pause();
+    btn.innerHTML = "▶ Play Music";
+  }
+}
+
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "floating";
+  heart.innerHTML = ["❤️","💕","💗","🌹","✨"][
+    Math.floor(Math.random()*5)
+  ];
+  heart.style.left = Math.random()*100 + "vw";
+  heart.style.fontSize = (18+Math.random()*25) + "px";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(),7000);
+},500);
+</script>
+
+</body>
+</html>
